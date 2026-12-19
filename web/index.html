@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0B2545">
+<title>Ami Events Finder</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="img/icon-192.png">
+<link rel="apple-touch-icon" href="img/icon-192.png">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<header class="top">
+  <img src="img/icon-192.png" alt="" class="appicon">
+  <div class="brand"><b>Ami Events Finder</b><small>Events, meetups and conferences near you</small></div>
+  <span id="modeBadge" class="badge">…</span>
+  <button id="btnExplain" class="ghost" title="How this works" aria-label="How this works">ⓘ <span class="hide-s">How it works</span></button>
+  <button id="btnSettings" class="ghost" title="Settings" aria-label="Settings">⚙ <span class="hide-s">Settings</span></button>
+</header>
+
+<main id="app">
+  <!-- Welcome / sign-up -->
+  <section id="viewWelcome" class="view">
+    <div class="welcome card">
+      <img src="img/icon-512.png" alt="" class="hero-icon">
+      <h1>Find events worth your time</h1>
+      <p class="muted">Conferences, DevFests, coding groups and meetups by ZIP code or city, on any everyday topic. Sign up to see the list.</p>
+      <div class="tabs" role="tablist">
+        <button class="tab on" data-auth="signup" role="tab">Sign up</button>
+        <button class="tab" data-auth="login" role="tab">Log in</button>
+      </div>
+      <form id="authForm" autocomplete="on">
+        <label class="only-signup">Your name<input name="name" autocomplete="name" maxlength="60"></label>
+        <label>Email<input name="email" type="email" autocomplete="email" required></label>
+        <label>Password <small class="muted only-signup">(8+ characters)</small><input name="password" type="password" autocomplete="current-password" minlength="8" required></label>
+        <label class="check only-signup"><input type="checkbox" name="agree"> <span>I am 13 or older and agree to the <a href="privacy.html" target="_blank" rel="noopener">privacy policy</a>.</span></label>
+        <button class="primary" type="submit" id="authSubmit">Create account</button>
+        <p id="authMsg" class="msg" role="alert"></p>
+        <p id="accountWhere" class="tiny muted"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Search + results -->
+  <section id="viewSearch" class="view hidden">
+    <div class="layout">
+      <form id="searchForm" class="card search">
+        <h2>Search events</h2>
+        <fieldset class="seg" aria-label="Where">
+          <label><input type="radio" name="where" value="zip" checked><span>ZIP code</span></label>
+          <label><input type="radio" name="where" value="city"><span>City &amp; state</span></label>
+          <label><input type="radio" name="where" value="online"><span>Online</span></label>
+        </fieldset>
+        <div class="where-zip"><label>ZIP code<input name="zip" inputmode="numeric" maxlength="5" placeholder="e.g. 78701" value="78701"></label></div>
+        <div class="where-city hidden row2">
+          <label>City<input name="city" placeholder="e.g. Seattle"></label>
+          <label>State<select name="state" id="stateSel"></select></label>
+        </div>
+        <label>Topic <small class="muted">(any everyday topic)</small><input name="topic" placeholder="e.g. AI, legal tech, Python, DevFest" maxlength="80"></label>
+        <div class="chips" id="topicChips"></div>
+        <div class="row2">
+          <label>Event type<select name="kind"><option>Any</option><option>Conference</option><option>DevFest</option><option>Meetup</option><option>Coding group</option><option>Workshop</option><option>Seminar</option></select></label>
+          <label>When<select name="days"><option value="7">Next 7 days</option><option value="30" selected>Next 30 days</option><option value="90">Next 90 days</option></select></label>
+        </div>
+        <div class="row2">
+          <label class="check"><input type="checkbox" name="freeOnly"> <span>Free only</span></label>
+          <label class="check"><input type="checkbox" name="includeOnline" checked> <span>Include online events</span></label>
+        </div>
+        <label id="sourceRow">Source<select name="source" id="sourceSel"><option value="sample">Sample events (practice, offline)</option></select></label>
+        <button class="primary" type="submit">Search</button>
+        <p id="searchMsg" class="msg" role="alert"></p>
+      </form>
+      <div class="results">
+        <div class="results-head"><h2 id="resultsTitle">Events</h2><span id="resultsCount" class="muted"></span></div>
+        <div id="resultsList" class="list"><p class="muted empty">Choose a place and topic, then tap Search.</p></div>
+      </div>
+      <aside id="explain" class="card explain">
+        <div class="explain-head"><h3>How it works</h3><button class="ghost small" id="closeExplain" aria-label="Close">✕</button></div>
+        <ol id="traceList" class="trace"><li class="muted">Run a search and each step appears here.</li></ol>
+        <div class="explain-map">
+          <h4>The parts of this app</h4>
+          <p><b>Screen</b> – the same HTML/CSS/JS on desktop, iPhone and Android.</p>
+          <p><b>Accounts</b> – <span id="explainAccounts"></span></p>
+          <p><b>Events</b> – sample events built into the app, or live sources through the server (Claude web search, Ticketmaster, confs.tech open data).</p>
+          <p><b>Safety</b> – every topic and chat question is checked; adult topics are blocked.</p>
+          <p><b>Chat</b> – <span id="explainChat"></span></p>
+        </div>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<!-- Chat -->
+<button id="chatFab" class="fab hidden" aria-label="Ask Ami">💬 Ask Ami</button>
+<section id="chat" class="chat hidden" aria-label="Chat">
+  <div class="chat-head"><b>Ask Ami</b><span id="chatMode" class="tiny muted"></span><button class="ghost small" id="chatClose" aria-label="Close chat">✕</button></div>
+  <div id="chatLog" class="chat-log"></div>
+  <form id="chatForm" class="chat-form"><input name="q" placeholder="e.g. Which events are free this weekend?" maxlength="400" autocomplete="off"><button class="primary">Send</button></form>
+</section>
+
+<!-- Dialogs -->
+<dialog id="dlgSettings">
+  <form method="dialog" class="dlg">
+    <h3>Settings</h3>
+    <p id="setAccount" class="muted"></p>
+    <div id="setServerBox">
+      <label>Server URL <small class="muted">(leave empty to use sample events on this device)</small><input id="setServer" placeholder="https://your-ami-server.onrender.com"></label>
+      <button type="button" id="setServerSave">Save server</button>
+    </div>
+    <div id="setKeysBox" class="hidden">
+      <h4>Live sources (saved on this computer only)</h4>
+      <label>Claude API key<input id="setClaude" type="password" placeholder="sk-ant-…" autocomplete="off"></label>
+      <label>Ticketmaster API key <small class="muted">(optional)</small><input id="setTm" type="password" autocomplete="off"></label>
+      <button type="button" id="setKeysSave">Save keys</button>
+    </div>
+    <p id="setMsg" class="msg"></p>
+    <hr>
+    <p><a href="privacy.html" target="_blank" rel="noopener">Privacy policy</a> · <span class="tiny muted" id="setVersion"></span></p>
+    <div class="row-btns"><button type="button" id="btnLogout">Log out</button><button type="button" id="btnDelete" class="danger">Delete my account</button><button value="close" class="primary">Close</button></div>
+  </form>
+</dialog>
+
+<dialog id="dlgDelete">
+  <form method="dialog" class="dlg">
+    <h3>Delete your account?</h3>
+    <p>This removes your account and saved data. It can't be undone.</p>
+    <label>Type your password to confirm<input id="delPw" type="password" autocomplete="current-password"></label>
+    <p id="delMsg" class="msg"></p>
+    <div class="row-btns"><button value="cancel">Cancel</button><button type="button" id="delConfirm" class="danger">Delete account</button></div>
+  </form>
+</dialog>
+
+<dialog id="dlgConsent">
+  <form method="dialog" class="dlg">
+    <h3>Before you chat</h3>
+    <p id="consentText"></p>
+    <div class="row-btns"><button value="no">Not now</button><button value="yes" class="primary">Allow</button></div>
+  </form>
+</dialog>
+
+<dialog id="dlgReport">
+  <form method="dialog" class="dlg">
+    <h3>Report this answer</h3>
+    <p class="muted">Tell us what was wrong. The answer text is included with your report.</p>
+    <select id="repReason"><option>Offensive or inappropriate</option><option>Wrong or made-up information</option><option>Unsafe link</option><option>Other</option></select>
+    <label>Note (optional)<input id="repNote" maxlength="300"></label>
+    <div class="row-btns"><button value="cancel">Cancel</button><button value="send" class="primary">Send report</button></div>
+  </form>
+</dialog>
+
+<dialog id="dlgRegister" class="wide">
+  <form method="dialog" class="dlg" id="regForm">
+    <p class="badge sample">SAMPLE REGISTRATION PAGE · practice only, nothing is booked</p>
+    <h3 id="regTitle"></h3>
+    <p id="regMeta" class="muted"></p>
+    <label>Full name<input id="regName" required></label>
+    <label>Email<input id="regEmail" type="email" required></label>
+    <label>Tickets<select id="regQty"><option>1</option><option>2</option><option>3</option></select></label>
+    <p id="regDone" class="msg ok"></p>
+    <div class="row-btns"><button value="close">Close</button><button type="button" id="regSubmit" class="primary">Register (practice)</button></div>
+  </form>
+</dialog>
+
+<div id="toast" class="toast" role="status"></div>
+<footer class="foot">Copyright – Amizent Tech Services – All Rights Reserved. · amizentai.com</footer>
+
+<script src="js/config.js"></script>
+<script src="js/safety.js"></script>
+<script src="js/tz.js"></script>
+<script src="js/demo.js"></script>
+<script src="js/api.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

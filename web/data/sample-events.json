@@ -1,0 +1,1619 @@
+{
+ "note": "Fictional practice events for teaching. Not real.",
+ "events": [
+  {
+   "id": "S001",
+   "title": "New York DevFest 2027",
+   "organizer": "New York Developer Community",
+   "theme": "Building with AI, Android, Cloud and Web: talks, codelabs and demos",
+   "topics": [
+    "devfest",
+    "ai",
+    "android",
+    "cloud",
+    "web development"
+   ],
+   "kind": "DevFest",
+   "dayOffset": 2,
+   "startLocal": "09:00",
+   "minutes": 480,
+   "timezone": "America/New_York",
+   "online": false,
+   "venue": "Riverside Innovation Hub",
+   "city": "New York",
+   "state": "NY",
+   "zip": "10001",
+   "cost": {
+    "free": false,
+    "amount": 25,
+    "currency": "USD"
+   },
+   "source": "sample"
+  },
+  {
+   "id": "S002",
+   "title": "Cloud & DevOps Summit",
+   "organizer": "Northstar Tech Events",
+   "theme": "Kubernetes, platform engineering and cost control",
+   "topics": [
+    "cloud",
+    "devops",
+    "kubernetes"
+   ],
+   "kind": "Conference",
+   "dayOffset": 11,
+   "startLocal": "08:30",
+   "minutes": 540,
+   "timezone": "America/New_York",
+   "online": false,
+   "venue": "Northgate Convention Center",
+   "city": "New York",
+   "state": "NY",
+   "zip": "10001",
+   "cost": {
+    "free": false,
+    "amount": 149,
+    "currency": "USD"
+   },
+   "source": "sample"
+  },
+  {
+   "id": "S003",
+   "title": "Legal Tech & AI Seminar",
+   "organizer": "New York Lawyers Technology Forum",
+   "theme": "Using AI tools ethically in legal practice (CLE credit available)",
+   "topics": [
+    "legal",
+    "law",
+    "ai",
+    "legal tech"
+   ],
+   "kind": "Seminar",
+   "dayOffset": 20,
+   "startLocal": "12:00",
+   "minutes": 120,
+   "timezone": "America/New_York",
+   "online": false,
+   "venue": "Civic Center Hall B",
+   "city": "New York",
+   "state": "NY",
+   "zip": "10001",
+   "cost": {
+    "free": false,
+    "amount": 60,
+    "currency": "USD"
+   },
+   "source": "sample"
+  },
+  {
+   "id": "S004",
+   "title": "Startup Pitch Practice",
+   "organizer": "LaunchPad New York",
+   "theme": "Founders practise pitches and get feedback from mentors",
+   "topics": [
+    "startups",
+    "entrepreneurship",
+    "business"
+   ],
+   "kind": "Meetup",
+   "dayOffset": 29,
+   "startLocal": "17:30",
+   "minutes": 150,
+   "timezone": "America/New_York",
+   "online": false,
+   "venue": "Riverside Innovation Hub",
+   "city": "New York",
+   "state": "NY",
+   "zip": "10001",
+   "cost": {
+    "free": false,
+    "amount": 10,
+    "currency": "USD"
+   },
+   "source": "sample"
+  },
+  {
+   "id": "S005",
+   "title": "UX Design Critique Night",
+   "organizer": "New York UX Circle",
+   "theme": "Bring a screen, get kind and useful design feedback",
+   "topics": [
+    "design",
+    "ux",
+    "product"
+   ],
+   "kind": "Meetup",
+   "dayOffset": 38,
+   "startLocal": "18:30",
+   "minutes": 120,
+   "timezone": "America/New_York",
+   "online": false,
+   "venue": "Northgate Convention Center",
+   "city": "New York",
+   "state": "NY",
+   "zip": "10001",
+   "cost": {
+    "free": true,
+    "amount": 0,
+    "currency": "USD"
+   },
+   "source": "sample"
+  },
+  {
+   "id": "S006",
+   "title": "Climate Tech Meetup",
+   "organizer": "GreenGrid Network",
+   "theme": "Software for energy, transport and sustainability",
+   "topics": [
+    "climate",
+    "sustainability",
+    "energy"
+   ],
+   "kind": "Meetup",
+   "dayOffset": 47,
+   "startLocal": "18:00",
+   "minutes": 120,
+   "timezone": "America/New_York",
+   "online": false,
+   "venue": "Foundry Makerspace",
+   "city": "New York",
+   "state": "NY",
+   "zip": "10001",
+   "cost": {
+    "free": true,
+    "amount": 0,
+    "currency": "USD"
+   },
+   "source": "sample"
+  },
+  {
+   "id": "S007",
+   "title": "San Francisco DevFest 2027",
+   "organizer": "San Francisco Developer Community",
+   "theme": "Building with AI, Android, Cloud and Web: talks, codelabs and demos",
+   "topics": [
+    "devfest",
+    "ai",
+    "android",
+    "cloud",
+    "web development"
+   ],
+   "kind": "DevFest",
+   "dayOffset": 5,
+   "startLocal": "09:00",
+   "minutes": 480,
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "venue": "Northgate Convention Center",
+   "city": "San Francisco",
+   "state": "CA",
+   "zip": "94103",
+   "cost": {
+    "free": false,
+    "amount": 25,
+    "currency": "USD"
+   },
+   "source": "sample"
+  },
+  {
+   "id": "S008",
+   "title": "Cloud & DevOps Summit",
+   "organizer": "Northstar Tech Events",
+   "theme": "Kubernetes, platform engineering and cost control",
+   "topics": [
+    "cloud",
+    "devops",
+    "kubernetes"
+   ],
+   "kind": "Conference",
+   "dayOffset": 14,
+   "startLocal": "08:30",
+   "minutes": 540,
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "venue": "Northgate Convention Center",
+   "city": "San Francisco",
+   "state": "CA",
+   "zip": "94103",
+   "cost": {
+    "free": false,
+    "amount": 149,
+    "currency": "USD"
+   },
+   "source": "sample"
+  },
+  {
+   "id": "S009",
+   "title": "Legal Tech & AI Seminar",
+   "organizer": "California Lawyers Technology Forum",
+   "theme": "Using AI tools ethically in legal practice (CLE credit available)",
+   "topics": [
+    "legal",
+    "law",
+    "ai",
+    "legal tech"
+   ],
+   "kind": "Seminar",
+   "dayOffset": 23,
+   "startLocal": "12:00",
+   "minutes": 120,
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "venue": "Brightline Coworking",
+   "city": "San Francisco",
+   "state": "CA",
+   "zip": "94103",
+   "cost": {
+    "free": false,
+    "amount": 60,
+    "currency": "USD"
+   },
+   "source": "sample"
+  },
+  {
+   "id": "S010",
+   "title": "UX Design Critique Night",
+   "organizer": "San Francisco UX Circle",
+   "theme": "Bring a screen, get kind and useful design feedback",
+   "topics": [
+    "design",
+    "ux",
+    "product"
+   ],
+   "kind": "Meetup",
+   "dayOffset": 32,
+   "startLocal": "18:30",
+   "minutes": 120,
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "venue": "Civic Center Hall B",
+   "city": "San Francisco",
+   "state": "CA",
+   "zip": "94103",
+   "cost": {
+    "free": true,
+    "amount": 0,
+    "currency": "USD"
+   },
+   "source": "sample"
+  },
+  {
+   "id": "S011",
+   "title": "Web Dev Study Jam: JavaScript",
+   "organizer": "Code Commons San Francisco",
+   "theme": "Build a small web app with modern JavaScript",
+   "topics": [
+    "web development",
+    "javascript",
+    "coding"
+   ],
+   "kind": "Workshop",
+   "dayOffset": 41,
+   "startLocal": "10:00",
+   "minutes": 240,
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "venue": "Foundry Makerspace",
+   "city": "San Francisco",
+   "state": "CA",
+   "zip": "94103",
+   "cost": {
+    "free": true,
+    "amount": 0,
+    "currency": "USD"
+   },
+   "source": "sample"
+  },
+  {
+   "id": "S012",
+   "title": "Small Business Finance Clinic",
+   "organizer": "San Francisco Business Library",
+   "theme": "Bookkeeping, taxes and cash flow for new owners",
+   "topics": [
+    "finance",
+    "small business",
+    "business"
+   ],
+   "kind": "Seminar",
+   "dayOffset": 50,
+   "startLocal": "11:00",
+   "minutes": 90,
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "venue": "Harborview Hotel Ballroom",
+   "city": "San Francisco",
+   "state": "CA",
+   "zip": "94103",
+   "cost": {
+    "free": true,
+    "amount": 0,
+    "currency": "USD"
+   },
+   "source": "sample"
+  },
+  {
+   "id": "S013",
+   "title": "Austin DevFest 2027",
+   "organizer": "Austin Developer Community",
+   "theme": "Building with AI, Android, Cloud and Web: talks, codelabs and demos",
+   "topics": [
+    "devfest",
+    "ai",
+    "android",
+    "cloud",
+    "web development"
+   ],
+   "kind": "DevFest",
+   "dayOffset": 8,
+   "startLocal": "09:00",
+   "minutes": 480,
+   "timezone": "America/Chicago",
+   "online": false,
+   "venue": "Maple Street Library, Room 2",
+   "city": "Austin",
+   "state": "TX",
+   "zip": "78701",
+   "cost": {
+    "free": false,
+    "amount": 25,
+    "currency": "USD"
+   },
+   "source": "sample"
+  },
+  {
+   "id": "S014",
+   "title": "Cloud & DevOps Summit",
+   "organizer": "Northstar Tech Events",
+   "theme": "Kubernetes, platform engineering and cost control",
+   "topics": [
+    "cloud",
+    "devops",
+    "kubernetes"
+   ],
+   "kind": "Conference",
+   "dayOffset": 17,
+   "startLocal": "08:30",
+   "minutes": 540,
+   "timezone": "America/Chicago",
+   "online": false,
+   "venue": "Riverside Innovation Hub",
+   "city": "Austin",
+   "state": "TX",
+   "zip": "78701",
+   "cost": {
+    "free": false,
+    "amount": 149,
+    "currency": "USD"
+   },
+   "source": "sample"
+  },
+  {
+   "id": "S015",
+   "title": "Women Who Code Breakfast",
+   "organizer": "Austin Tech Collective",
+   "theme": "Career stories and mentoring for developers",
+   "topics": [
+    "career",
+    "diversity",
+    "coding"
+   ],
+   "kind": "Meetup",
+   "dayOffset": 26,
+   "startLocal": "08:00",
+   "minutes": 90,
+   "timezone": "America/Chicago",
+   "online": false,
+   "venue": "Riverside Innovation Hub",
+   "city": "Austin",
+   "state": "TX",
+   "zip": "78701",
+   "cost": {
+    "free": true,
+    "amount": 0,
+    "currency": "USD"
+   },
+   "source": "sample"
+  },
+  {
+   "id": "S016",
+   "title": "Startup Pitch Practice",
+   "organizer": "LaunchPad Austin",
+   "theme": "Founders practise pitches and get feedback from mentors",
+   "topics": [
+    "startups",
+    "entrepreneurship",
+    "business"
+   ],
+   "kind": "Meetup",
+   "dayOffset": 35,
+   "startLocal": "17:30",
+   "minutes": 150,
+   "timezone": "America/Chicago",
+   "online": false,
+   "venue": "Civic Center Hall B",
+   "city": "Austin",
+   "state": "TX",
+   "zip": "78701",
+   "cost": {
+    "free": false,
+    "amount": 10,
+    "currency": "USD"
+   },
+   "source": "sample"
+  },
+  {
+   "id": "S017",
+   "title": "Healthcare Innovation Forum",
+   "organizer": "MedTech Bridge",
+   "theme": "Digital health, patient data privacy and AI in clinics",
+   "topics": [
+    "healthcare",
+    "health tech",
+    "ai"
+   ],
+   "kind": "Conference",
+   "dayOffset": 44,
+   "startLocal": "09:00",
+   "minutes": 420,
+   "timezone": "America/Chicago",
+   "online": false,
+   "venue": "Harborview Hotel Ballroom",
+   "city": "Austin",
+   "state": "TX",
+   "zip": "78701",
+   "cost": {
+    "free": false,
+    "amount": 99,
+    "currency": "USD"
+   },
+   "source": "sample"
+  },
+  {
+   "id": "S018",
+   "title": "Web Dev Study Jam: JavaScript",
+   "organizer": "Code Commons Austin",
+   "theme": "Build a small web app with modern JavaScript",
+   "topics": [
+    "web development",
+    "javascript",
+    "coding"
+   ],
+   "kind": "Workshop",
+   "dayOffset": 53,
+   "startLocal": "10:00",
+   "minutes": 240,
+   "timezone": "America/Chicago",
+   "online": false,
+   "venue": "Harborview Hotel Ballroom",
+   "city": "Austin",
+   "state": "TX",
+   "zip": "78701",
+   "cost": {
+    "free": true,
+    "amount": 0,
+    "currency": "USD"
+   },
+   "source": "sample"
+  },
+  {
+   "id": "S019",
+   "title": "Chicago DevFest 2027",
+   "organizer": "Chicago Developer Community",
+   "theme": "Building with AI, Android, Cloud and Web: talks, codelabs and demos",
+   "topics": [
+    "devfest",
+    "ai",
+    "android",
+    "cloud",
+    "web development"
+   ],
+   "kind": "DevFest",
+   "dayOffset": 11,
+   "startLocal": "09:00",
+   "minutes": 480,
+   "timezone": "America/Chicago",
+   "online": false,
+   "venue": "City College Tech Hall",
+   "city": "Chicago",
+   "state": "IL",
+   "zip": "60601",
+   "cost": {
+    "free": false,
+    "amount": 25,
+    "currency": "USD"
+   },
+   "source": "sample"
+  },
+  {
+   "id": "S020",
+   "title": "Cloud & DevOps Summit",
+   "organizer": "Northstar Tech Events",
+   "theme": "Kubernetes, platform engineering and cost control",
+   "topics": [
+    "cloud",
+    "devops",
+    "kubernetes"
+   ],
+   "kind": "Conference",
+   "dayOffset": 20,
+   "startLocal": "08:30",
+   "minutes": 540,
+   "timezone": "America/Chicago",
+   "online": false,
+   "venue": "Brightline Coworking",
+   "city": "Chicago",
+   "state": "IL",
+   "zip": "60601",
+   "cost": {
+    "free": false,
+    "amount": 149,
+    "currency": "USD"
+   },
+   "source": "sample"
+  },
+  {
+   "id": "S021",
+   "title": "Legal Tech & AI Seminar",
+   "organizer": "Illinois Lawyers Technology Forum",
+   "theme": "Using AI tools ethically in legal practice (CLE credit available)",
+   "topics": [
+    "legal",
+    "law",
+    "ai",
+    "legal tech"
+   ],
+   "kind": "Seminar",
+   "dayOffset": 29,
+   "startLocal": "12:00",
+   "minutes": 120,
+   "timezone": "America/Chicago",
+   "online": false,
+   "venue": "Foundry Makerspace",
+   "city": "Chicago",
+   "state": "IL",
+   "zip": "60601",
+   "cost": {
+    "free": false,
+    "amount": 60,
+    "currency": "USD"
+   },
+   "source": "sample"
+  },
+  {
+   "id": "S022",
+   "title": "UX Design Critique Night",
+   "organizer": "Chicago UX Circle",
+   "theme": "Bring a screen, get kind and useful design feedback",
+   "topics": [
+    "design",
+    "ux",
+    "product"
+   ],
+   "kind": "Meetup",
+   "dayOffset": 38,
+   "startLocal": "18:30",
+   "minutes": 120,
+   "timezone": "America/Chicago",
+   "online": false,
+   "venue": "Foundry Makerspace",
+   "city": "Chicago",
+   "state": "IL",
+   "zip": "60601",
+   "cost": {
+    "free": true,
+    "amount": 0,
+    "currency": "USD"
+   },
+   "source": "sample"
+  },
+  {
+   "id": "S023",
+   "title": "Web Dev Study Jam: JavaScript",
+   "organizer": "Code Commons Chicago",
+   "theme": "Build a small web app with modern JavaScript",
+   "topics": [
+    "web development",
+    "javascript",
+    "coding"
+   ],
+   "kind": "Workshop",
+   "dayOffset": 47,
+   "startLocal": "10:00",
+   "minutes": 240,
+   "timezone": "America/Chicago",
+   "online": false,
+   "venue": "Northgate Convention Center",
+   "city": "Chicago",
+   "state": "IL",
+   "zip": "60601",
+   "cost": {
+    "free": true,
+    "amount": 0,
+    "currency": "USD"
+   },
+   "source": "sample"
+  },
+  {
+   "id": "S024",
+   "title": "Small Business Finance Clinic",
+   "organizer": "Chicago Business Library",
+   "theme": "Bookkeeping, taxes and cash flow for new owners",
+   "topics": [
+    "finance",
+    "small business",
+    "business"
+   ],
+   "kind": "Seminar",
+   "dayOffset": 56,
+   "startLocal": "11:00",
+   "minutes": 90,
+   "timezone": "America/Chicago",
+   "online": false,
+   "venue": "Riverside Innovation Hub",
+   "city": "Chicago",
+   "state": "IL",
+   "zip": "60601",
+   "cost": {
+    "free": true,
+    "amount": 0,
+    "currency": "USD"
+   },
+   "source": "sample"
+  },
+  {
+   "id": "S025",
+   "title": "Seattle DevFest 2027",
+   "organizer": "Seattle Developer Community",
+   "theme": "Building with AI, Android, Cloud and Web: talks, codelabs and demos",
+   "topics": [
+    "devfest",
+    "ai",
+    "android",
+    "cloud",
+    "web development"
+   ],
+   "kind": "DevFest",
+   "dayOffset": 14,
+   "startLocal": "09:00",
+   "minutes": 480,
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "venue": "Riverside Innovation Hub",
+   "city": "Seattle",
+   "state": "WA",
+   "zip": "98101",
+   "cost": {
+    "free": false,
+    "amount": 25,
+    "currency": "USD"
+   },
+   "source": "sample"
+  },
+  {
+   "id": "S026",
+   "title": "AI Builders Night",
+   "organizer": "Seattle AI Builders",
+   "theme": "Hands-on demos: building assistants with large language models",
+   "topics": [
+    "ai",
+    "machine learning",
+    "llm"
+   ],
+   "kind": "Meetup",
+   "dayOffset": 23,
+   "startLocal": "18:30",
+   "minutes": 150,
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "venue": "Foundry Makerspace",
+   "city": "Seattle",
+   "state": "WA",
+   "zip": "98101",
+   "cost": {
+    "free": true,
+    "amount": 0,
+    "currency": "USD"
+   },
+   "source": "sample"
+  },
+  {
+   "id": "S027",
+   "title": "Python Coding Circle",
+   "organizer": "PySEA User Group",
+   "theme": "Beginner-friendly Python practice in small groups",
+   "topics": [
+    "python",
+    "coding",
+    "beginners"
+   ],
+   "kind": "Coding group",
+   "dayOffset": 32,
+   "startLocal": "18:00",
+   "minutes": 120,
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "venue": "Brightline Coworking",
+   "city": "Seattle",
+   "state": "WA",
+   "zip": "98101",
+   "cost": {
+    "free": true,
+    "amount": 0,
+    "currency": "USD"
+   },
+   "source": "sample"
+  },
+  {
+   "id": "S028",
+   "title": "Startup Pitch Practice",
+   "organizer": "LaunchPad Seattle",
+   "theme": "Founders practise pitches and get feedback from mentors",
+   "topics": [
+    "startups",
+    "entrepreneurship",
+    "business"
+   ],
+   "kind": "Meetup",
+   "dayOffset": 41,
+   "startLocal": "17:30",
+   "minutes": 150,
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "venue": "Harborview Hotel Ballroom",
+   "city": "Seattle",
+   "state": "WA",
+   "zip": "98101",
+   "cost": {
+    "free": false,
+    "amount": 10,
+    "currency": "USD"
+   },
+   "source": "sample"
+  },
+  {
+   "id": "S029",
+   "title": "UX Design Critique Night",
+   "organizer": "Seattle UX Circle",
+   "theme": "Bring a screen, get kind and useful design feedback",
+   "topics": [
+    "design",
+    "ux",
+    "product"
+   ],
+   "kind": "Meetup",
+   "dayOffset": 50,
+   "startLocal": "18:30",
+   "minutes": 120,
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "venue": "Maple Street Library, Room 2",
+   "city": "Seattle",
+   "state": "WA",
+   "zip": "98101",
+   "cost": {
+    "free": true,
+    "amount": 0,
+    "currency": "USD"
+   },
+   "source": "sample"
+  },
+  {
+   "id": "S030",
+   "title": "Small Business Finance Clinic",
+   "organizer": "Seattle Business Library",
+   "theme": "Bookkeeping, taxes and cash flow for new owners",
+   "topics": [
+    "finance",
+    "small business",
+    "business"
+   ],
+   "kind": "Seminar",
+   "dayOffset": 59,
+   "startLocal": "11:00",
+   "minutes": 90,
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "venue": "Harborview Hotel Ballroom",
+   "city": "Seattle",
+   "state": "WA",
+   "zip": "98101",
+   "cost": {
+    "free": true,
+    "amount": 0,
+    "currency": "USD"
+   },
+   "source": "sample"
+  },
+  {
+   "id": "S031",
+   "title": "Atlanta DevFest 2027",
+   "organizer": "Atlanta Developer Community",
+   "theme": "Building with AI, Android, Cloud and Web: talks, codelabs and demos",
+   "topics": [
+    "devfest",
+    "ai",
+    "android",
+    "cloud",
+    "web development"
+   ],
+   "kind": "DevFest",
+   "dayOffset": 17,
+   "startLocal": "09:00",
+   "minutes": 480,
+   "timezone": "America/New_York",
+   "online": false,
+   "venue": "Riverside Innovation Hub",
+   "city": "Atlanta",
+   "state": "GA",
+   "zip": "30303",
+   "cost": {
+    "free": false,
+    "amount": 25,
+    "currency": "USD"
+   },
+   "source": "sample"
+  },
+  {
+   "id": "S032",
+   "title": "AI Builders Night",
+   "organizer": "Atlanta AI Builders",
+   "theme": "Hands-on demos: building assistants with large language models",
+   "topics": [
+    "ai",
+    "machine learning",
+    "llm"
+   ],
+   "kind": "Meetup",
+   "dayOffset": 26,
+   "startLocal": "18:30",
+   "minutes": 150,
+   "timezone": "America/New_York",
+   "online": false,
+   "venue": "Harborview Hotel Ballroom",
+   "city": "Atlanta",
+   "state": "GA",
+   "zip": "30303",
+   "cost": {
+    "free": true,
+    "amount": 0,
+    "currency": "USD"
+   },
+   "source": "sample"
+  },
+  {
+   "id": "S033",
+   "title": "Legal Tech & AI Seminar",
+   "organizer": "Georgia Lawyers Technology Forum",
+   "theme": "Using AI tools ethically in legal practice (CLE credit available)",
+   "topics": [
+    "legal",
+    "law",
+    "ai",
+    "legal tech"
+   ],
+   "kind": "Seminar",
+   "dayOffset": 35,
+   "startLocal": "12:00",
+   "minutes": 120,
+   "timezone": "America/New_York",
+   "online": false,
+   "venue": "Maple Street Library, Room 2",
+   "city": "Atlanta",
+   "state": "GA",
+   "zip": "30303",
+   "cost": {
+    "free": false,
+    "amount": 60,
+    "currency": "USD"
+   },
+   "source": "sample"
+  },
+  {
+   "id": "S034",
+   "title": "Data Science Lightning Talks",
+   "organizer": "Atlanta Data Folks",
+   "theme": "Five-minute talks on dashboards, forecasting and data cleaning",
+   "topics": [
+    "data science",
+    "analytics",
+    "data"
+   ],
+   "kind": "Meetup",
+   "dayOffset": 44,
+   "startLocal": "18:00",
+   "minutes": 120,
+   "timezone": "America/New_York",
+   "online": false,
+   "venue": "Brightline Coworking",
+   "city": "Atlanta",
+   "state": "GA",
+   "zip": "30303",
+   "cost": {
+    "free": true,
+    "amount": 0,
+    "currency": "USD"
+   },
+   "source": "sample"
+  },
+  {
+   "id": "S035",
+   "title": "Climate Tech Meetup",
+   "organizer": "GreenGrid Network",
+   "theme": "Software for energy, transport and sustainability",
+   "topics": [
+    "climate",
+    "sustainability",
+    "energy"
+   ],
+   "kind": "Meetup",
+   "dayOffset": 53,
+   "startLocal": "18:00",
+   "minutes": 120,
+   "timezone": "America/New_York",
+   "online": false,
+   "venue": "Maple Street Library, Room 2",
+   "city": "Atlanta",
+   "state": "GA",
+   "zip": "30303",
+   "cost": {
+    "free": true,
+    "amount": 0,
+    "currency": "USD"
+   },
+   "source": "sample"
+  },
+  {
+   "id": "S036",
+   "title": "Small Business Finance Clinic",
+   "organizer": "Atlanta Business Library",
+   "theme": "Bookkeeping, taxes and cash flow for new owners",
+   "topics": [
+    "finance",
+    "small business",
+    "business"
+   ],
+   "kind": "Seminar",
+   "dayOffset": 62,
+   "startLocal": "11:00",
+   "minutes": 90,
+   "timezone": "America/New_York",
+   "online": false,
+   "venue": "Northgate Convention Center",
+   "city": "Atlanta",
+   "state": "GA",
+   "zip": "30303",
+   "cost": {
+    "free": true,
+    "amount": 0,
+    "currency": "USD"
+   },
+   "source": "sample"
+  },
+  {
+   "id": "S037",
+   "title": "Boston DevFest 2027",
+   "organizer": "Boston Developer Community",
+   "theme": "Building with AI, Android, Cloud and Web: talks, codelabs and demos",
+   "topics": [
+    "devfest",
+    "ai",
+    "android",
+    "cloud",
+    "web development"
+   ],
+   "kind": "DevFest",
+   "dayOffset": 20,
+   "startLocal": "09:00",
+   "minutes": 480,
+   "timezone": "America/New_York",
+   "online": false,
+   "venue": "Civic Center Hall B",
+   "city": "Boston",
+   "state": "MA",
+   "zip": "02108",
+   "cost": {
+    "free": false,
+    "amount": 25,
+    "currency": "USD"
+   },
+   "source": "sample"
+  },
+  {
+   "id": "S038",
+   "title": "Women Who Code Breakfast",
+   "organizer": "Boston Tech Collective",
+   "theme": "Career stories and mentoring for developers",
+   "topics": [
+    "career",
+    "diversity",
+    "coding"
+   ],
+   "kind": "Meetup",
+   "dayOffset": 29,
+   "startLocal": "08:00",
+   "minutes": 90,
+   "timezone": "America/New_York",
+   "online": false,
+   "venue": "Foundry Makerspace",
+   "city": "Boston",
+   "state": "MA",
+   "zip": "02108",
+   "cost": {
+    "free": true,
+    "amount": 0,
+    "currency": "USD"
+   },
+   "source": "sample"
+  },
+  {
+   "id": "S039",
+   "title": "Cybersecurity Essentials Workshop",
+   "organizer": "SecureStart Academy",
+   "theme": "Phishing, passwords and incident basics for small teams",
+   "topics": [
+    "cybersecurity",
+    "security"
+   ],
+   "kind": "Workshop",
+   "dayOffset": 38,
+   "startLocal": "13:00",
+   "minutes": 180,
+   "timezone": "America/New_York",
+   "online": false,
+   "venue": "Riverside Innovation Hub",
+   "city": "Boston",
+   "state": "MA",
+   "zip": "02108",
+   "cost": {
+    "free": false,
+    "amount": 45,
+    "currency": "USD"
+   },
+   "source": "sample"
+  },
+  {
+   "id": "S040",
+   "title": "Legal Tech & AI Seminar",
+   "organizer": "Massachusetts Lawyers Technology Forum",
+   "theme": "Using AI tools ethically in legal practice (CLE credit available)",
+   "topics": [
+    "legal",
+    "law",
+    "ai",
+    "legal tech"
+   ],
+   "kind": "Seminar",
+   "dayOffset": 47,
+   "startLocal": "12:00",
+   "minutes": 120,
+   "timezone": "America/New_York",
+   "online": false,
+   "venue": "Riverside Innovation Hub",
+   "city": "Boston",
+   "state": "MA",
+   "zip": "02108",
+   "cost": {
+    "free": false,
+    "amount": 60,
+    "currency": "USD"
+   },
+   "source": "sample"
+  },
+  {
+   "id": "S041",
+   "title": "Healthcare Innovation Forum",
+   "organizer": "MedTech Bridge",
+   "theme": "Digital health, patient data privacy and AI in clinics",
+   "topics": [
+    "healthcare",
+    "health tech",
+    "ai"
+   ],
+   "kind": "Conference",
+   "dayOffset": 56,
+   "startLocal": "09:00",
+   "minutes": 420,
+   "timezone": "America/New_York",
+   "online": false,
+   "venue": "Northgate Convention Center",
+   "city": "Boston",
+   "state": "MA",
+   "zip": "02108",
+   "cost": {
+    "free": false,
+    "amount": 99,
+    "currency": "USD"
+   },
+   "source": "sample"
+  },
+  {
+   "id": "S042",
+   "title": "Web Dev Study Jam: JavaScript",
+   "organizer": "Code Commons Boston",
+   "theme": "Build a small web app with modern JavaScript",
+   "topics": [
+    "web development",
+    "javascript",
+    "coding"
+   ],
+   "kind": "Workshop",
+   "dayOffset": 65,
+   "startLocal": "10:00",
+   "minutes": 240,
+   "timezone": "America/New_York",
+   "online": false,
+   "venue": "Riverside Innovation Hub",
+   "city": "Boston",
+   "state": "MA",
+   "zip": "02108",
+   "cost": {
+    "free": true,
+    "amount": 0,
+    "currency": "USD"
+   },
+   "source": "sample"
+  },
+  {
+   "id": "S043",
+   "title": "Denver DevFest 2027",
+   "organizer": "Denver Developer Community",
+   "theme": "Building with AI, Android, Cloud and Web: talks, codelabs and demos",
+   "topics": [
+    "devfest",
+    "ai",
+    "android",
+    "cloud",
+    "web development"
+   ],
+   "kind": "DevFest",
+   "dayOffset": 23,
+   "startLocal": "09:00",
+   "minutes": 480,
+   "timezone": "America/Denver",
+   "online": false,
+   "venue": "Riverside Innovation Hub",
+   "city": "Denver",
+   "state": "CO",
+   "zip": "80202",
+   "cost": {
+    "free": false,
+    "amount": 25,
+    "currency": "USD"
+   },
+   "source": "sample"
+  },
+  {
+   "id": "S044",
+   "title": "AI Builders Night",
+   "organizer": "Denver AI Builders",
+   "theme": "Hands-on demos: building assistants with large language models",
+   "topics": [
+    "ai",
+    "machine learning",
+    "llm"
+   ],
+   "kind": "Meetup",
+   "dayOffset": 32,
+   "startLocal": "18:30",
+   "minutes": 150,
+   "timezone": "America/Denver",
+   "online": false,
+   "venue": "Riverside Innovation Hub",
+   "city": "Denver",
+   "state": "CO",
+   "zip": "80202",
+   "cost": {
+    "free": true,
+    "amount": 0,
+    "currency": "USD"
+   },
+   "source": "sample"
+  },
+  {
+   "id": "S045",
+   "title": "Python Coding Circle",
+   "organizer": "PyDEN User Group",
+   "theme": "Beginner-friendly Python practice in small groups",
+   "topics": [
+    "python",
+    "coding",
+    "beginners"
+   ],
+   "kind": "Coding group",
+   "dayOffset": 41,
+   "startLocal": "18:00",
+   "minutes": 120,
+   "timezone": "America/Denver",
+   "online": false,
+   "venue": "Foundry Makerspace",
+   "city": "Denver",
+   "state": "CO",
+   "zip": "80202",
+   "cost": {
+    "free": true,
+    "amount": 0,
+    "currency": "USD"
+   },
+   "source": "sample"
+  },
+  {
+   "id": "S046",
+   "title": "Data Science Lightning Talks",
+   "organizer": "Denver Data Folks",
+   "theme": "Five-minute talks on dashboards, forecasting and data cleaning",
+   "topics": [
+    "data science",
+    "analytics",
+    "data"
+   ],
+   "kind": "Meetup",
+   "dayOffset": 50,
+   "startLocal": "18:00",
+   "minutes": 120,
+   "timezone": "America/Denver",
+   "online": false,
+   "venue": "Riverside Innovation Hub",
+   "city": "Denver",
+   "state": "CO",
+   "zip": "80202",
+   "cost": {
+    "free": true,
+    "amount": 0,
+    "currency": "USD"
+   },
+   "source": "sample"
+  },
+  {
+   "id": "S047",
+   "title": "Startup Pitch Practice",
+   "organizer": "LaunchPad Denver",
+   "theme": "Founders practise pitches and get feedback from mentors",
+   "topics": [
+    "startups",
+    "entrepreneurship",
+    "business"
+   ],
+   "kind": "Meetup",
+   "dayOffset": 59,
+   "startLocal": "17:30",
+   "minutes": 150,
+   "timezone": "America/Denver",
+   "online": false,
+   "venue": "City College Tech Hall",
+   "city": "Denver",
+   "state": "CO",
+   "zip": "80202",
+   "cost": {
+    "free": false,
+    "amount": 10,
+    "currency": "USD"
+   },
+   "source": "sample"
+  },
+  {
+   "id": "S048",
+   "title": "Healthcare Innovation Forum",
+   "organizer": "MedTech Bridge",
+   "theme": "Digital health, patient data privacy and AI in clinics",
+   "topics": [
+    "healthcare",
+    "health tech",
+    "ai"
+   ],
+   "kind": "Conference",
+   "dayOffset": 68,
+   "startLocal": "09:00",
+   "minutes": 420,
+   "timezone": "America/Denver",
+   "online": false,
+   "venue": "Foundry Makerspace",
+   "city": "Denver",
+   "state": "CO",
+   "zip": "80202",
+   "cost": {
+    "free": false,
+    "amount": 99,
+    "currency": "USD"
+   },
+   "source": "sample"
+  },
+  {
+   "id": "S049",
+   "title": "Phoenix DevFest 2027",
+   "organizer": "Phoenix Developer Community",
+   "theme": "Building with AI, Android, Cloud and Web: talks, codelabs and demos",
+   "topics": [
+    "devfest",
+    "ai",
+    "android",
+    "cloud",
+    "web development"
+   ],
+   "kind": "DevFest",
+   "dayOffset": 26,
+   "startLocal": "09:00",
+   "minutes": 480,
+   "timezone": "America/Phoenix",
+   "online": false,
+   "venue": "Riverside Innovation Hub",
+   "city": "Phoenix",
+   "state": "AZ",
+   "zip": "85004",
+   "cost": {
+    "free": false,
+    "amount": 25,
+    "currency": "USD"
+   },
+   "source": "sample"
+  },
+  {
+   "id": "S050",
+   "title": "AI Builders Night",
+   "organizer": "Phoenix AI Builders",
+   "theme": "Hands-on demos: building assistants with large language models",
+   "topics": [
+    "ai",
+    "machine learning",
+    "llm"
+   ],
+   "kind": "Meetup",
+   "dayOffset": 35,
+   "startLocal": "18:30",
+   "minutes": 150,
+   "timezone": "America/Phoenix",
+   "online": false,
+   "venue": "Riverside Innovation Hub",
+   "city": "Phoenix",
+   "state": "AZ",
+   "zip": "85004",
+   "cost": {
+    "free": true,
+    "amount": 0,
+    "currency": "USD"
+   },
+   "source": "sample"
+  },
+  {
+   "id": "S051",
+   "title": "Women Who Code Breakfast",
+   "organizer": "Phoenix Tech Collective",
+   "theme": "Career stories and mentoring for developers",
+   "topics": [
+    "career",
+    "diversity",
+    "coding"
+   ],
+   "kind": "Meetup",
+   "dayOffset": 44,
+   "startLocal": "08:00",
+   "minutes": 90,
+   "timezone": "America/Phoenix",
+   "online": false,
+   "venue": "Foundry Makerspace",
+   "city": "Phoenix",
+   "state": "AZ",
+   "zip": "85004",
+   "cost": {
+    "free": true,
+    "amount": 0,
+    "currency": "USD"
+   },
+   "source": "sample"
+  },
+  {
+   "id": "S052",
+   "title": "Healthcare Innovation Forum",
+   "organizer": "MedTech Bridge",
+   "theme": "Digital health, patient data privacy and AI in clinics",
+   "topics": [
+    "healthcare",
+    "health tech",
+    "ai"
+   ],
+   "kind": "Conference",
+   "dayOffset": 53,
+   "startLocal": "09:00",
+   "minutes": 420,
+   "timezone": "America/Phoenix",
+   "online": false,
+   "venue": "Riverside Innovation Hub",
+   "city": "Phoenix",
+   "state": "AZ",
+   "zip": "85004",
+   "cost": {
+    "free": false,
+    "amount": 99,
+    "currency": "USD"
+   },
+   "source": "sample"
+  },
+  {
+   "id": "S053",
+   "title": "Climate Tech Meetup",
+   "organizer": "GreenGrid Network",
+   "theme": "Software for energy, transport and sustainability",
+   "topics": [
+    "climate",
+    "sustainability",
+    "energy"
+   ],
+   "kind": "Meetup",
+   "dayOffset": 62,
+   "startLocal": "18:00",
+   "minutes": 120,
+   "timezone": "America/Phoenix",
+   "online": false,
+   "venue": "City College Tech Hall",
+   "city": "Phoenix",
+   "state": "AZ",
+   "zip": "85004",
+   "cost": {
+    "free": true,
+    "amount": 0,
+    "currency": "USD"
+   },
+   "source": "sample"
+  },
+  {
+   "id": "S054",
+   "title": "Small Business Finance Clinic",
+   "organizer": "Phoenix Business Library",
+   "theme": "Bookkeeping, taxes and cash flow for new owners",
+   "topics": [
+    "finance",
+    "small business",
+    "business"
+   ],
+   "kind": "Seminar",
+   "dayOffset": 71,
+   "startLocal": "11:00",
+   "minutes": 90,
+   "timezone": "America/Phoenix",
+   "online": false,
+   "venue": "Civic Center Hall B",
+   "city": "Phoenix",
+   "state": "AZ",
+   "zip": "85004",
+   "cost": {
+    "free": true,
+    "amount": 0,
+    "currency": "USD"
+   },
+   "source": "sample"
+  },
+  {
+   "id": "S055",
+   "title": "Global AI Agents Conference (online)",
+   "organizer": "OpenAgents Forum",
+   "theme": "Designing safe, useful AI agents",
+   "topics": [
+    "ai",
+    "agents",
+    "llm"
+   ],
+   "kind": "Conference",
+   "dayOffset": 4,
+   "startLocal": "11:00",
+   "minutes": 360,
+   "timezone": "America/New_York",
+   "online": true,
+   "venue": "Online",
+   "city": "",
+   "state": "",
+   "zip": "",
+   "cost": {
+    "free": false,
+    "amount": 79,
+    "currency": "USD"
+   },
+   "source": "sample"
+  },
+  {
+   "id": "S056",
+   "title": "Remote Rust Coding Dojo",
+   "organizer": "Rustaceans Online",
+   "theme": "Pair-programming katas in Rust",
+   "topics": [
+    "rust",
+    "coding"
+   ],
+   "kind": "Coding group",
+   "dayOffset": 15,
+   "startLocal": "19:00",
+   "minutes": 120,
+   "timezone": "America/Los_Angeles",
+   "online": true,
+   "venue": "Online",
+   "city": "",
+   "state": "",
+   "zip": "",
+   "cost": {
+    "free": true,
+    "amount": 0,
+    "currency": "USD"
+   },
+   "source": "sample"
+  },
+  {
+   "id": "S057",
+   "title": "Intro to Contract Law for Founders (webinar)",
+   "organizer": "Founders Legal Basics",
+   "theme": "Contracts, IP and hiring: what founders should know",
+   "topics": [
+    "legal",
+    "law",
+    "startups"
+   ],
+   "kind": "Seminar",
+   "dayOffset": 26,
+   "startLocal": "12:00",
+   "minutes": 60,
+   "timezone": "America/Chicago",
+   "online": true,
+   "venue": "Online",
+   "city": "",
+   "state": "",
+   "zip": "",
+   "cost": {
+    "free": true,
+    "amount": 0,
+    "currency": "USD"
+   },
+   "source": "sample"
+  },
+  {
+   "id": "S058",
+   "title": "Accessibility Testing Live",
+   "organizer": "A11y Practice Lab",
+   "theme": "Testing websites with screen readers and keyboard only",
+   "topics": [
+    "accessibility",
+    "web development",
+    "testing"
+   ],
+   "kind": "Workshop",
+   "dayOffset": 37,
+   "startLocal": "14:00",
+   "minutes": 120,
+   "timezone": "America/New_York",
+   "online": true,
+   "venue": "Online",
+   "city": "",
+   "state": "",
+   "zip": "",
+   "cost": {
+    "free": false,
+    "amount": 15,
+    "currency": "USD"
+   },
+   "source": "sample"
+  },
+  {
+   "id": "S059",
+   "title": "Teachers' AI Classroom Hour",
+   "organizer": "EdTech Commons",
+   "theme": "Practical AI activities for middle and high school classes",
+   "topics": [
+    "education",
+    "ai",
+    "teaching"
+   ],
+   "kind": "Meetup",
+   "dayOffset": 48,
+   "startLocal": "16:00",
+   "minutes": 60,
+   "timezone": "America/Denver",
+   "online": true,
+   "venue": "Online",
+   "city": "",
+   "state": "",
+   "zip": "",
+   "cost": {
+    "free": true,
+    "amount": 0,
+    "currency": "USD"
+   },
+   "source": "sample"
+  }
+ ]
+}

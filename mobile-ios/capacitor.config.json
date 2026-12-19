@@ -1,0 +1,12 @@
+{
+  "appId": "com.amizent.eventsfinder",
+  "appName": "Ami Events Finder",
+  "webDir": "www",
+  "ios": {
+    "contentInset": "never",
+    "backgroundColor": "#0B2545"
+  },
+  "plugins": {
+    "SplashScreen": { "launchShowDuration": 800, "backgroundColor": "#0B2545" }
+  }
+}

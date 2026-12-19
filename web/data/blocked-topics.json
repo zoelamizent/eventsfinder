@@ -1,0 +1,6 @@
+{"note": "Topic safety rules shared by the app and the server. Words match whole words after cleaning; 'squashed' terms also match with spaces and dots removed.",
+ "allowedPhrases": ["sexual harassment", "adult education", "adult learning", "adult literacy", "young adult", "adult ed", "sex offender registry law", "adulting"],
+ "words": ["adult", "adults only", "porn", "porno", "pornography", "xxx", "sex", "sexy", "sexual", "nsfw", "erotic", "erotica", "escort", "escorts", "strip club", "stripper", "strippers", "striptease", "fetish", "bdsm", "kink", "kinky", "nude", "nudes", "nudity", "naked", "onlyfans", "hookup", "hookups", "swinger", "swingers", "camgirl", "cam girl", "brothel", "hentai", "18+", "21+ party", "lingerie party", "orgy", "milf", "playboy", "burlesque"],
+ "squashed": ["porn", "xxx", "nsfw", "onlyfans", "hentai", "camgirl", "bdsm"],
+ "message": "This app only lists events on everyday, legal topics. Adult or sexual topics aren't allowed. Try a topic like AI, law, health, design or coding."
+}

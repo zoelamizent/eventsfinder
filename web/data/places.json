@@ -1,0 +1,13 @@
+{"note": "ZIP codes known to the offline sample mode. Live mode accepts any US ZIP.",
+ "zips": {
+  "10001": ["New York", "NY"], "10003": ["New York", "NY"], "10011": ["New York", "NY"], "10016": ["New York", "NY"],
+  "94103": ["San Francisco", "CA"], "94105": ["San Francisco", "CA"], "94107": ["San Francisco", "CA"],
+  "78701": ["Austin", "TX"], "78702": ["Austin", "TX"], "78704": ["Austin", "TX"],
+  "60601": ["Chicago", "IL"], "60603": ["Chicago", "IL"], "60607": ["Chicago", "IL"],
+  "98101": ["Seattle", "WA"], "98104": ["Seattle", "WA"], "98109": ["Seattle", "WA"],
+  "30303": ["Atlanta", "GA"], "30308": ["Atlanta", "GA"], "30309": ["Atlanta", "GA"],
+  "02108": ["Boston", "MA"], "02110": ["Boston", "MA"], "02116": ["Boston", "MA"],
+  "80202": ["Denver", "CO"], "80205": ["Denver", "CO"], "80211": ["Denver", "CO"],
+  "85004": ["Phoenix", "AZ"], "85003": ["Phoenix", "AZ"]},
+ "states": {"AL":"Alabama","AK":"Alaska","AZ":"Arizona","AR":"Arkansas","CA":"California","CO":"Colorado","CT":"Connecticut","DE":"Delaware","DC":"District of Columbia","FL":"Florida","GA":"Georgia","HI":"Hawaii","ID":"Idaho","IL":"Illinois","IN":"Indiana","IA":"Iowa","KS":"Kansas","KY":"Kentucky","LA":"Louisiana","ME":"Maine","MD":"Maryland","MA":"Massachusetts","MI":"Michigan","MN":"Minnesota","MS":"Mississippi","MO":"Missouri","MT":"Montana","NE":"Nebraska","NV":"Nevada","NH":"New Hampshire","NJ":"New Jersey","NM":"New Mexico","NY":"New York","NC":"North Carolina","ND":"North Dakota","OH":"Ohio","OK":"Oklahoma","OR":"Oregon","PA":"Pennsylvania","RI":"Rhode Island","SC":"South Carolina","SD":"South Dakota","TN":"Tennessee","TX":"Texas","UT":"Utah","VT":"Vermont","VA":"Virginia","WA":"Washington","WV":"West Virginia","WI":"Wisconsin","WY":"Wyoming"}
+}

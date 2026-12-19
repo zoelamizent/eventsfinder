@@ -1,0 +1,24 @@
+{
+  "name": "ami-events-finder-ios",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ami Events Finder for iPhone (Capacitor 8). Shares the web app in ../web.",
+  "scripts": {
+    "copy-web": "node scripts/copy-web.mjs ios",
+    "add": "npm run copy-web && npx cap add ios",
+    "sync": "npm run copy-web && npx cap sync ios",
+    "open": "npx cap open ios",
+    "run": "npm run sync && npx cap run ios",
+    "icons": "npx @capacitor/assets generate --ios --iconBackgroundColor '#0B2545' --splashBackgroundColor '#0B2545'"
+  },
+  "dependencies": {
+    "@capacitor/core": "^8.0.0",
+    "@capacitor/browser": "^8.0.0",
+    "@capacitor/ios": "^8.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.0.0",
+    "@capacitor/assets": "^3.0.0"
+  },
+  "engines": { "node": ">=22" }
+}
