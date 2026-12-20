@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <!-- Ami Events Finder background: light pastel wash with faint event line-art.
+       Kept very light so dark text on top stays readable. -->
+  <defs>
+    <linearGradient id="wash" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F3F8FF"/>
+      <stop offset=".5" stop-color="#F6F9FC"/>
+      <stop offset="1" stop-color="#FFF8F0"/>
+    </linearGradient>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="70"/>
+    </filter>
+    <!-- One shared stroke style for all icons -->
+    <style>
+      .ic { fill: none; stroke: #1F5FAD; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; opacity: .09; }
+      .ic.teal { stroke: #0E8A7E; } .ic.amber { stroke: #B86E00; }
+    </style>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#wash)"/>
+
+  <!-- Soft colour clouds -->
+  <g filter="url(#soft)">
+    <circle cx="180"  cy="160" r="230" fill="#D6E8FF" opacity=".55"/>
+    <circle cx="1420" cy="180" r="250" fill="#D3F3EE" opacity=".55"/>
+    <circle cx="1300" cy="860" r="260" fill="#FFE6CC" opacity=".5"/>
+    <circle cx="300"  cy="880" r="230" fill="#ECE4FB" opacity=".55"/>
+    <circle cx="820"  cy="500" r="200" fill="#E3F0FF" opacity=".5"/>
+  </g>
+
+  <!-- Faint event icons -->
+  <!-- (left side is kept clear for the welcome illustration) -->
+  <!-- map pin -->
+  <g class="ic teal" transform="translate(1440 430)">
+    <path d="M35 0 C15 0 0 15 0 34 C0 60 35 92 35 92 C35 92 70 60 70 34 C70 15 55 0 35 0 Z"/><circle cx="35" cy="34" r="12"/>
+  </g>
+  <!-- ticket -->
+  <g class="ic amber" transform="translate(620 90) rotate(10)">
+    <path d="M0 0 H130 V22 A14 14 0 0 0 130 50 V72 H0 V50 A14 14 0 0 0 0 22 Z"/><line x1="92" y1="6" x2="92" y2="66" stroke-dasharray="6 8"/>
+  </g>
+  <!-- microphone -->
+  <g class="ic" transform="translate(1080 70)">
+    <rect x="0" y="0" width="36" height="58" rx="18"/><path d="M-14 36 A32 32 0 0 0 50 36"/><line x1="18" y1="68" x2="18" y2="88"/><line x1="0" y1="88" x2="36" y2="88"/>
+  </g>
+  <!-- people / meetup -->
+  <g class="ic amber" transform="translate(1180 640)">
+    <circle cx="30" cy="22" r="16"/><path d="M0 84 C0 58 14 46 30 46 C46 46 60 58 60 84"/>
+    <circle cx="82" cy="28" r="13"/><path d="M62 84 C64 64 72 54 82 54 C96 54 106 64 106 84"/>
+  </g>
+  <!-- lightbulb (workshops) -->
+  <g class="ic" transform="translate(760 860)">
+    <path d="M30 0 C12 0 0 14 0 30 C0 42 8 50 14 58 V70 H46 V58 C52 50 60 42 60 30 C60 14 48 0 30 0 Z"/><line x1="18" y1="82" x2="42" y2="82"/>
+  </g>
+  <!-- stars and confetti -->
+  <g class="ic amber"><path d="M470 300 l8 18 l20 2 l-15 13 l5 19 l-18 -10 l-18 10 l5 -19 l-15 -13 l20 -2 z"/></g>
+  <g class="ic teal"><path d="M1000 760 l6 13 l14 1 l-11 9 l4 14 l-13 -7 l-13 7 l4 -14 l-11 -9 l14 -1 z"/></g>
+  <g class="ic"><path d="M1530 760 l6 13 l14 1 l-11 9 l4 14 l-13 -7 l-13 7 l4 -14 l-11 -9 l14 -1 z"/></g>
+  <g class="ic teal"><circle cx="380" cy="120" r="5"/><circle cx="910" cy="260" r="4"/><circle cx="1260" cy="380" r="5"/><circle cx="560" cy="760" r="4"/><circle cx="1560" cy="80" r="4"/></g>
+  <g class="ic amber"><line x1="240" y1="520" x2="256" y2="508"/><line x1="1340" y1="540" x2="1356" y2="552"/><line x1="880" y1="140" x2="896" y2="128"/><line x1="460" y1="930" x2="476" y2="918"/></g>
+</svg>

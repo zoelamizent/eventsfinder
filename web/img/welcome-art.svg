@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 560" width="420" height="560">
+  <!-- Ami Events Finder welcome illustration: a friendly event scene
+       (speaker, screen, audience, map pin, calendar, confetti). Decorative. -->
+  <defs>
+    <linearGradient id="blob" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E1ECFF"/>
+      <stop offset="1" stop-color="#DDF4EF"/>
+    </linearGradient>
+    <linearGradient id="spot" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE9B8" stop-opacity=".95"/>
+      <stop offset="1" stop-color="#FFF6E3" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="pin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F7B84B"/>
+      <stop offset="1" stop-color="#E08A12"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="160%">
+      <feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#0B2545" flood-opacity=".12"/>
+    </filter>
+  </defs>
+
+  <!-- Organic background shape -->
+  <path d="M74 118 C128 36 286 26 352 98 C424 176 414 306 372 386 C330 466 196 506 116 456 C36 406 18 206 74 118 Z" fill="url(#blob)"/>
+  <!-- dotted accent -->
+  <g fill="#1F5FAD" opacity=".18">
+    <circle cx="352" cy="430" r="3"/><circle cx="366" cy="430" r="3"/><circle cx="380" cy="430" r="3"/>
+    <circle cx="352" cy="444" r="3"/><circle cx="366" cy="444" r="3"/><circle cx="380" cy="444" r="3"/>
+    <circle cx="352" cy="458" r="3"/><circle cx="366" cy="458" r="3"/><circle cx="380" cy="458" r="3"/>
+  </g>
+
+  <!-- Spotlight -->
+  <rect x="196" y="40" width="28" height="16" rx="5" fill="#0B2545"/>
+  <polygon points="200,56 220,56 300,330 120,330" fill="url(#spot)"/>
+
+  <!-- Stage floor -->
+  <ellipse cx="214" cy="368" rx="172" ry="17" fill="#C9DBF4"/>
+
+  <!-- Presentation screen -->
+  <g filter="url(#shadow)">
+    <rect x="104" y="138" width="206" height="128" rx="14" fill="#fff" stroke="#0B2545" stroke-width="3"/>
+  </g>
+  <rect x="124" y="154" width="92" height="9" rx="4.5" fill="#C9D8EE"/>
+  <rect x="124" y="169" width="58" height="7" rx="3.5" fill="#E3EAF5"/>
+  <!-- bar chart -->
+  <rect x="130" y="212" width="20" height="40" rx="4" fill="#0E8A7E"/>
+  <rect x="158" y="190" width="20" height="62" rx="4" fill="#1F5FAD"/>
+  <rect x="186" y="202" width="20" height="50" rx="4" fill="#F2A93B"/>
+  <rect x="214" y="180" width="20" height="72" rx="4" fill="#7FD1C6"/>
+  <!-- trend line -->
+  <polyline points="246,236 264,218 278,226 296,190" fill="none" stroke="#E5508A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="296" cy="190" r="5" fill="#E5508A"/>
+  <!-- stand -->
+  <line x1="207" y1="266" x2="207" y2="300" stroke="#0B2545" stroke-width="5" stroke-linecap="round"/>
+  <line x1="186" y1="302" x2="228" y2="302" stroke="#0B2545" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- Speaker -->
+  <g>
+    <rect x="320" y="318" width="11" height="48" rx="5" fill="#0B2545"/>
+    <rect x="336" y="318" width="11" height="48" rx="5" fill="#0B2545"/>
+    <rect x="312" y="262" width="44" height="66" rx="18" fill="#0E8A7E"/>
+    <!-- pointing arm -->
+    <line x1="318" y1="280" x2="292" y2="246" stroke="#0E8A7E" stroke-width="10" stroke-linecap="round"/>
+    <circle cx="290" cy="243" r="6" fill="#E9B78F"/>
+    <!-- lanyard badge -->
+    <path d="M326 266 L334 290 L342 266" fill="none" stroke="#fff" stroke-width="2"/>
+    <rect x="327" y="288" width="14" height="12" rx="3" fill="#fff"/>
+    <!-- head -->
+    <circle cx="334" cy="244" r="17" fill="#E9B78F"/>
+    <path d="M317 242 C317 222 351 220 352 240 C346 232 330 230 317 242 Z" fill="#3B2A20"/>
+    <circle cx="339" cy="246" r="1.8" fill="#0B2545"/>
+    <path d="M332 252 Q337 256 342 252" stroke="#0B2545" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <!-- Audience -->
+  <g>
+    <path d="M62 500 C62 458 126 458 126 500 Z" fill="#1F5FAD"/>
+    <circle cx="94" cy="446" r="18" fill="#F3D2B3"/>
+    <path d="M76 442 C78 424 112 424 112 442 C104 434 86 434 76 442 Z" fill="#6B4226"/>
+
+    <path d="M142 500 C142 458 206 458 206 500 Z" fill="#F2A93B"/>
+    <circle cx="174" cy="446" r="18" fill="#8D5A3B"/>
+    <path d="M156 440 C156 418 192 418 192 440 C190 428 158 428 156 440 Z" fill="#1E1E2A"/>
+    <!-- raised hand -->
+    <line x1="200" y1="468" x2="218" y2="414" stroke="#F2A93B" stroke-width="10" stroke-linecap="round"/>
+    <circle cx="219" cy="410" r="7" fill="#8D5A3B"/>
+
+    <path d="M222 500 C222 458 286 458 286 500 Z" fill="#8E7CF0"/>
+    <circle cx="254" cy="446" r="18" fill="#C68B5E"/>
+    <path d="M234 446 C232 420 276 420 274 446 C270 432 240 432 234 446 Z" fill="#2B1B14"/>
+
+    <path d="M302 500 C302 458 366 458 366 500 Z" fill="#0E8A7E"/>
+    <circle cx="334" cy="446" r="18" fill="#F5D7BC"/>
+    <path d="M316 444 C316 424 352 424 352 444 C344 436 324 436 316 444 Z" fill="#C2772F"/>
+  </g>
+
+  <!-- Speech bubble -->
+  <g filter="url(#shadow)">
+    <rect x="22" y="360" width="76" height="40" rx="16" fill="#fff"/>
+    <path d="M70 398 L82 414 L84 398 Z" fill="#fff"/>
+  </g>
+  <text x="60" y="386" text-anchor="middle" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="17" font-weight="700" fill="#0B2545">Hi!</text>
+
+  <!-- Heart bubble -->
+  <g filter="url(#shadow)"><circle cx="388" cy="300" r="20" fill="#fff"/></g>
+  <path d="M388 310 l-9 -9 a5.5 5.5 0 0 1 9 -7 a5.5 5.5 0 0 1 9 7 z" fill="#E5508A"/>
+
+  <!-- Map pin -->
+  <g transform="translate(64 108) rotate(-10)" filter="url(#shadow)">
+    <path d="M0 -40 C-22 -40 -36 -23 -36 -4 C-36 23 0 50 0 50 C0 50 36 23 36 -4 C36 -23 22 -40 0 -40 Z" fill="url(#pin)"/>
+    <circle cx="0" cy="-4" r="13" fill="#fff"/>
+  </g>
+  <ellipse cx="72" cy="166" rx="18" ry="5" fill="#0B2545" opacity=".1"/>
+
+  <!-- Calendar card -->
+  <g transform="translate(316 40) rotate(9)" filter="url(#shadow)">
+    <rect x="0" y="0" width="78" height="72" rx="12" fill="#fff"/>
+    <path d="M0 12 A12 12 0 0 1 12 0 H66 A12 12 0 0 1 78 12 V22 H0 Z" fill="#0E8A7E"/>
+    <rect x="18" y="-6" width="6" height="14" rx="3" fill="#0B2545"/>
+    <rect x="54" y="-6" width="6" height="14" rx="3" fill="#0B2545"/>
+    <text x="39" y="58" text-anchor="middle" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="28" font-weight="800" fill="#0B2545">24</text>
+  </g>
+
+  <!-- Confetti & sparkles -->
+  <g>
+    <rect x="150" y="84" width="10" height="5" rx="2" fill="#E5508A" transform="rotate(30 155 86)"/>
+    <rect x="262" y="70" width="10" height="5" rx="2" fill="#0E8A7E" transform="rotate(-25 267 72)"/>
+    <rect x="40" y="250" width="10" height="5" rx="2" fill="#1F5FAD" transform="rotate(50 45 252)"/>
+    <rect x="384" y="200" width="10" height="5" rx="2" fill="#F2A93B" transform="rotate(-40 389 202)"/>
+    <circle cx="120" cy="64" r="4" fill="#F2A93B"/>
+    <circle cx="298" cy="112" r="3.5" fill="#E5508A"/>
+    <circle cx="30" cy="196" r="3.5" fill="#0E8A7E"/>
+    <circle cx="404" cy="372" r="3.5" fill="#1F5FAD"/>
+    <path d="M244 30 l4 10 l10 4 l-10 4 l-4 10 l-4 -10 l-10 -4 l10 -4 z" fill="#F2A93B"/>
+    <path d="M38 300 l3 7 l7 3 l-7 3 l-3 7 l-3 -7 l-7 -3 l7 -3 z" fill="#8E7CF0"/>
+    <path d="M396 132 l3 7 l7 3 l-7 3 l-3 7 l-3 -7 l-7 -3 l7 -3 z" fill="#0E8A7E"/>
+  </g>
+
+  <!-- Caption -->
+  <text x="210" y="540" text-anchor="middle" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="22" font-weight="700" fill="#0B2545">Discover <tspan fill="#0E8A7E">·</tspan> Meet <tspan fill="#0E8A7E">·</tspan> Learn</text>
+</svg>
