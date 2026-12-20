@@ -14,7 +14,11 @@ a { color:var(--blue); }
 .muted { color:var(--muted); } .tiny { font-size:12px; }
 .top { position:sticky; top:0; z-index:20; display:flex; align-items:center; gap:10px; padding:calc(10px + var(--sat)) calc(14px + var(--sar)) 10px calc(14px + var(--sal)); background:var(--navy); color:#fff; }
 .appicon { width:34px; height:34px; border-radius:8px; }
-.brand { display:flex; flex-direction:column; line-height:1.15; flex:1; min-width:0; }
+.brand { display:flex; flex-direction:column; line-height:1.15; flex:0 1 auto; min-width:0; }
+/* AmIzent round logo right beside the title; the spacer pushes the buttons right */
+.title-logo { width:46px; height:46px; margin:-4px 0 -4px 8px; border-radius:50%; flex-shrink:0; background:#fff;
+  box-shadow:0 0 0 2px rgba(255,255,255,.25), 0 0 14px rgba(127,209,198,.45); }
+.top-spacer { flex:1; }
 .brand b { font-size:17px; } .brand small { opacity:.8; font-size:12px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
 .badge { font-size:11px; font-weight:700; letter-spacing:.04em; padding:3px 8px; border-radius:999px; background:#E8EEF7; color:var(--navy); white-space:nowrap; }
 .badge.live { background:#D9F3EF; color:#065F55; } .badge.sample { background:#FFF1D6; color:#7A4A00; }
@@ -95,8 +99,8 @@ hr { border:0; border-top:1px solid var(--line); margin:14px 0; }
 .toast.show { opacity:1; }
 .foot { text-align:center; font-size:11px; color:var(--muted); padding:0 10px calc(78px + var(--sab)); }
 @media (max-width:759px) { .hide-s { display:none; } .brand small { display:none; } .brand b { white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
-  .top { gap:8px; } .top button.ghost { min-width:40px; padding:6px 9px; } }
-@media (max-width:380px) { .row2 { grid-template-columns:1fr; } .appicon { width:28px; height:28px; } .brand b { font-size:15px; } }
+  .top { gap:8px; } .title-logo { width:38px; height:38px; margin-left:2px; } .top button.ghost { min-width:40px; padding:6px 9px; } }
+@media (max-width:380px) { .row2 { grid-template-columns:1fr; } .appicon { width:28px; height:28px; } .title-logo { width:30px; height:30px; } .brand b { font-size:15px; } }
 @media (min-width:760px) { .layout { grid-template-columns:340px 1fr; } .search { position:sticky; top:76px; align-self:start; }
   .chat { left:auto; right:20px; bottom:20px; width:400px; border-radius:16px; } }
 @media (min-width:1000px) and (max-width:1179px) { .list { grid-template-columns:1fr 1fr; } }
